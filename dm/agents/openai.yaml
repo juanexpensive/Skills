@@ -1,0 +1,4 @@
+interface:
+  display_name: "DM"
+  short_description: "Co-Master por fases para Pathfinder 2e"
+  default_prompt: "Use $dm para preparar una sesión de Pathfinder 2e paso a paso."
