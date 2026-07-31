@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recuperar presentaciones fotografiadas"
+  short_description: "Limpia fotos de pantallas y crea PPTX"
+  default_prompt: "Usa $recover-projected-decks para recuperar estas fotos o PowerPoint de presentaciones proyectadas."
