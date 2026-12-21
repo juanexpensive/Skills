@@ -1,4 +1,0 @@
-interface:
-  display_name: "Duo"
-  short_description: "Documenta y verifica una réplica independiente"
-  default_prompt: "Use $duo para documentar esta tarea y verificar que otro agente puede replicarla de forma independiente."
